@@ -1,0 +1,244 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:#f3f3f3;
+}
+
+.logo img{
+width:60px;
+}
+
+.menu a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-size:15px;
+}
+
+.nav-btn a{
+margin-left:20px;
+text-decoration:none;
+color:#5c3a82;
+font-size:14px;
+}
+
+
+/* Hero Section */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+padding:60px 80px;
+}
+
+.hero-image img{
+width:600px;
+height:350px;
+object-fit:cover;
+}
+
+.hero-text h2{
+font-size:22px;
+color:#333;
+}
+
+.hero-text h1{
+font-size:40px;
+margin:10px 0 20px;
+color:#5c3a82;
+}
+
+.hero-text button{
+background:#5c3a82;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:14px;
+cursor:pointer;
+}
+
+
+/* Why Section */
+
+.why{
+text-align:center;
+padding:60px 80px;
+background:#f7f7f7;
+}
+
+.why h2{
+margin-bottom:40px;
+font-size:24px;
+}
+
+.why-box{
+display:flex;
+justify-content:center;
+gap:120px;
+}
+
+.box img{
+width:40px;
+margin-bottom:10px;
+}
+
+.box p{
+font-size:14px;
+color:#333;
+}
+
+/* Blogs Section */
+
+.blogs{
+padding:60px 80px;
+background:#f5f5f5;
+}
+
+.blogs h2{
+margin-bottom:30px;
+font-size:24px;
+color:#333;
+margin-left: 150px;
+}
+
+.blog-container{
+display:flex;
+gap:30px;
+margin-left: 100px;
+}
+
+.blog-card{
+width:250px;
+margin: 70px;
+}
+
+.blog-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.blog-card h3{
+font-size:16px;
+margin-bottom:8px;
+}
+
+.blog-card p{
+font-size:13px;
+color:#555;
+}
+
+.view-btn{
+display:block;
+margin:40px auto;
+background:#5c3a82;
+color:white;
+border:none;
+padding:12px 30px;
+cursor:pointer;
+font-size:14px;
+}
+
+/* Projects Section */
+
+.projects{
+padding:80px;
+background:#f7f7f7;
+margin-left: 100px;
+}
+
+.project-container{
+display:flex;
+align-items:center;
+gap:80px;
+}
+
+.project-image img{
+width:420px;
+height:420px;
+object-fit:cover;
+border:5px solid #6a7a96;
+}
+
+.project-text h2{
+font-size:26px;
+margin-bottom:20px;
+}
+
+.project-text p{
+font-size:14px;
+margin-bottom:15px;
+color:#555;
+}
+
+.project-text button{
+background:#5c3a82;
+color:white;
+border:none;
+padding:12px 30px;
+cursor:pointer;
+}
+
+
+
+/* Customers Section */
+
+.customers{
+padding:80px;
+text-align:center;
+}
+
+.customer-text{
+margin-top:10px;
+color:#666;
+font-size:14px;
+}
+
+.customer-container{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:50px;
+}
+
+.customer-card{
+background:white;
+padding:20px;
+display:flex;
+align-items:center;
+gap:15px;
+width:280px;
+box-shadow:0 0 10px rgba(0,0,0,0.05);
+}
+
+.customer-card img{
+width:60px;
+height:60px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.customer-card h4{
+font-size:15px;
+margin-bottom:5px;
+}
+
+.customer-card p{
+font-size:13px;
+color:#555;
+}
